@@ -1,0 +1,3 @@
+﻿display_name: "Directory Migrator"
+short_description: "Migrate software data directories to another drive using robocopy + directory junctions"
+default_prompt: "帮我将软件的默认目录从 C 盘迁移到 D 盘"
